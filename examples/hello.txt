@@ -1,0 +1,1 @@
+Example artifact 1 (dummy data).
